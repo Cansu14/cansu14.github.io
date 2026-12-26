@@ -2,3 +2,5 @@ node_modules/
 _site/
 /data/
 .env*
+.DS_Store
+.idea/

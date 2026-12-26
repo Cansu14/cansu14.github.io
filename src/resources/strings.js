@@ -8,7 +8,6 @@ export const strings = Object.freeze({
   educationTitle: 'Education',
   githubLink: 'GitHub',
   linkedinLink: 'LinkedIn',
-  savePdf: 'Save as PDF',
   loadError: 'The page could not be loaded. Please refresh.',
   calendarLabel: (total) => `${total} GitHub contributions in the last year`,
   calendarEmptyLabel: 'GitHub contribution calendar',

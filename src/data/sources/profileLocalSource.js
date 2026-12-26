@@ -19,7 +19,7 @@ const profile = {
       accent: 'violet',
       description: 'Discover what to see in tourist cities, with ideas and background on every area.',
       highlights: ['Lists places to visit in each city', 'Gives ideas and information about each area'],
-      tags: ['Compose Multiplatform', 'Jetpack Compose', 'Ktor', 'Koin', 'MVI'],
+      tags: ['Compose Multiplatform', 'Ktor', 'Koin', 'MVI'],
       isPrivate: true,
     },
     {

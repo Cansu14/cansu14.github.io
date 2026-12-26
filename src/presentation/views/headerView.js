@@ -11,7 +11,6 @@ export function headerView(profile) {
         h('a', { class: 'button button--primary', href: `mailto:${profile.email}` }, profile.email),
         externalLink(profile.linkedinUrl, strings.linkedinLink),
         externalLink(profile.githubUrl, strings.githubLink),
-        h('button', { type: 'button', class: 'button print', onclick: () => window.print() }, strings.savePdf),
       ),
     ),
   );
