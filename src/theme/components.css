@@ -92,7 +92,7 @@ a { color: var(--color-link); }
 .highlights li::marker { color: var(--accent); }
 .project__footer { margin-top: auto; }
 
-.calendar-card { padding-inline: var(--space-3); }
+.calendar-card { padding: var(--space-2); }
 /* All weeks share the available width, so the calendar never scrolls. */
 .calendar {
   display: grid;
