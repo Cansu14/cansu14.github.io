@@ -40,7 +40,6 @@
   --radius-pill: 99rem;
   --content-width: 54rem;
   --avatar-size: 6rem;
-  --cell-size: 0.8rem;
   --cell-gap: clamp(1px, 0.35vw, 3px);
 
   --duration-enter: 600ms;

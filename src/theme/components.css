@@ -92,19 +92,13 @@ a { color: var(--color-link); }
 .highlights li::marker { color: var(--accent); }
 .project__footer { margin-top: auto; }
 
-.calendar-card {
-  justify-self: center;
-  width: fit-content;
-  max-width: 100%;
-  padding: var(--space-3);
-}
-/* Fixed cell size; cells only shrink when the screen is too narrow. */
+.calendar-card { padding-inline: var(--space-3); }
+/* All weeks share the available width, so the calendar never scrolls. */
 .calendar {
   display: grid;
-  grid-template-columns: repeat(var(--weeks), minmax(0, 1fr));
+  grid-template-columns: repeat(53, minmax(0, 1fr));
   gap: var(--cell-gap);
-  width: calc(var(--weeks) * var(--cell-size) + (var(--weeks) - 1) * var(--cell-gap));
-  max-width: 100%;
+  width: 100%;
 }
 .day { aspect-ratio: 1; border-radius: 20%; background: var(--color-level-0); }
 .day--1 { background: var(--color-level-1); }

@@ -1,4 +1,3 @@
-import { WEEKS } from '../../domain/models/contribution.js';
 import { strings } from '../../resources/strings.js';
 import { h } from './dom.js';
 
@@ -18,7 +17,5 @@ export function renderCalendar(container, calendar) {
   const hasData = calendar.days.some((day) => day.date);
   container.setAttribute('aria-label',
     hasData ? strings.calendarLabel(calendar.total) : strings.calendarEmptyLabel);
-  const grid = h('div', { class: 'calendar' }, calendar.days.map(dayCell));
-  grid.style.setProperty('--weeks', WEEKS);
-  container.replaceChildren(grid);
+  container.replaceChildren(h('div', { class: 'calendar' }, calendar.days.map(dayCell)));
 }
