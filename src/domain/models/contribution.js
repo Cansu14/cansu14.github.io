@@ -2,7 +2,8 @@
  * @typedef {{ date: string, count: number, level: 0|1|2|3|4, week: number, weekday: number }} Day
  * @typedef {{ total: number, days: Day[] }} Calendar
  */
-export const WEEKS = 53;
+/** About six months. */
+export const WEEKS = 26;
 export const DAYS_PER_WEEK = 7;
 
 /** A blank calendar, shown until real data is available. */

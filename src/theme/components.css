@@ -96,9 +96,11 @@ a { color: var(--color-link); }
 /* All weeks share the available width, so the calendar never scrolls. */
 .calendar {
   display: grid;
-  grid-template-columns: repeat(53, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--weeks), minmax(0, 1fr));
   gap: var(--cell-gap);
   width: 100%;
+  max-width: calc(var(--weeks) * var(--cell-max));
+  margin-inline: auto;
 }
 .day { aspect-ratio: 1; border-radius: 20%; background: var(--color-level-0); }
 .day--1 { background: var(--color-level-1); }
