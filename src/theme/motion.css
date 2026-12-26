@@ -1,0 +1,26 @@
+@media screen and (prefers-reduced-motion: no-preference) {
+  main > * { animation: rise var(--duration-enter) ease-out backwards; }
+  main > :nth-child(2) { animation-delay: 100ms; }
+  main > :nth-child(3) { animation-delay: 200ms; }
+  main > :nth-child(4) { animation-delay: 300ms; }
+
+  /* Cells appear left to right, then a gentle wave passes over them. */
+  .day {
+    animation:
+      pop 400ms calc(var(--week) * var(--stagger)) backwards,
+      wave var(--duration-wave) calc(2s + var(--week) * 60ms) ease-in-out infinite;
+  }
+
+  .avatar::before { animation: spin 8s linear infinite; }
+  h1 { background-size: 200% auto; animation: shine 6s ease-in-out infinite alternate; }
+  .project { transition: translate 250ms, border-color 250ms; }
+  .project:hover { translate: 0 -5px; }
+  .project__icon svg { animation: float 4s ease-in-out infinite; }
+}
+
+@keyframes rise { from { opacity: 0; translate: 0 1rem; } }
+@keyframes pop { from { opacity: 0; scale: 0; } }
+@keyframes wave { 8% { translate: 0 -3px; } 16% { translate: 0; } }
+@keyframes spin { to { rotate: 1turn; } }
+@keyframes shine { to { background-position: 100% 0; } }
+@keyframes float { 50% { translate: 0 -4px; } }
