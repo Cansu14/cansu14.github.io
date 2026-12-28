@@ -21,6 +21,11 @@ const profile = {
       highlights: ['Lists places to visit in each city', 'Gives ideas and information about each area'],
       tags: ['Compose Multiplatform', 'Ktor', 'Koin', 'MVI'],
       isPrivate: true,
+      screenshots: [
+        { src: './src/assets/tour-guide-1.jpg', alt: 'Cities list screen' },
+        { src: './src/assets/tour-guide-2.jpg', alt: 'City home screen' },
+        { src: './src/assets/tour-guide-3.jpg', alt: 'Landmark detail with audio' },
+      ],
     },
     {
       name: 'Word Practice',

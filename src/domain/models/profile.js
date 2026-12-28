@@ -1,7 +1,8 @@
 /**
+ * @typedef {{ src: string, alt: string }} Screenshot
  * @typedef {{
  *   name: string, icon: 'pin'|'book', accent: string, url?: string | null, description: string,
- *   highlights: string[], tags: string[], isPrivate?: boolean
+ *   highlights: string[], tags: string[], isPrivate?: boolean, screenshots?: Screenshot[]
  * }} Project
  * @typedef {{ title: string, accent: string, items: string[] }} SkillGroup
  * @typedef {{ title: string, place: string, period: string }} Entry
