@@ -7,7 +7,7 @@ const profile = {
   githubUrl: 'https://github.com/Cansu14',
   skillGroups: [
     { title: 'Mobile', accent: 'violet', items: ['Kotlin', 'Jetpack Compose', 'Compose Multiplatform'] },
-    { title: 'Libraries', accent: 'blue', items: ['Ktor', 'Retrofit', 'Koin', 'Supabase'] },
+    { title: 'Libraries', accent: 'blue', items: ['Ktor', 'Retrofit', 'Koin', 'Supabase', 'Room'] },
     { title: 'Architecture', accent: 'green', items: ['MVI', 'MVVM'] },
     { title: 'Tools', accent: 'orange', items: ['Git', 'GitHub'] },
   ],
@@ -35,6 +35,15 @@ const profile = {
       description: 'A personal dictionary that turns your own words into practice sessions.',
       highlights: ['Add your own words', 'Practise them and track your progress'],
       tags: ['Compose Multiplatform', 'Supabase', 'Ktor', 'Koin', 'MVI'],
+    },
+    {
+      name: 'Planner',
+      icon: 'calendar',
+      accent: 'pink',
+      url: 'https://github.com/Cansu14/PlannerApp',
+      description: 'A pastel planner for Android and iOS with daily, weekly and monthly views.',
+      highlights: ['Plan by hour, week or month', 'Light and dark mode with theme colors'],
+      tags: ['Compose Multiplatform', 'Room', 'Koin', 'MVI'],
     },
   ],
   // Empty sections are hidden. Entry: { title, place, period }

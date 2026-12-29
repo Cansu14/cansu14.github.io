@@ -14,6 +14,7 @@ a { color: var(--color-link); }
 .accent-violet { --accent: var(--color-violet); }
 .accent-blue { --accent: var(--color-blue); }
 .accent-green { --accent: var(--color-green); }
+.accent-pink { --accent: var(--color-pink); }
 .accent-orange { --accent: var(--color-orange); }
 
 .card {
